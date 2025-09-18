@@ -1,0 +1,142 @@
+/* common.css - extracted from original HTML */
+:root {
+  --bg-color: #f3f6fa;
+  --header-gradient: linear-gradient(90deg, #6a11cb, #2575fc);
+  --sidebar-bg: #ffffff;
+  --card-bg: #ffffff;   
+  --text-color: #333;
+  --heading-color: #2575fc;
+  --link-hover: #2575fc;
+}
+
+body.dark {
+  --bg-color: #181818;
+  --header-gradient: linear-gradient(90deg, #141e30, #243b55);
+  --sidebar-bg: #242424;
+  --card-bg: #2e2e2e;
+  --text-color: #e0e0e0;
+  --heading-color: #00bcd4;
+  --link-hover: #00bcd4;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: var(--bg-color);
+  color: var(--text-color);
+  transition: background 0.3s, color 0.3s;
+}
+
+header {
+  background: var(--header-gradient);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+}
+
+.toggle-btn {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  background: white;
+  color: #2575fc;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+body.dark .toggle-btn {
+  background: #444;
+  color: #00bcd4;
+}
+
+.toggle-btn:hover {
+  background: var(--link-hover);
+  color: white;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background: var(--sidebar-bg);
+  padding: 20px;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+  transition: background 0.3s;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 12px 0;
+}
+
+.sidebar a {
+  display: block;
+  padding: 10px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background: var(--link-hover);
+  color: white;
+  transform: scale(1.05);
+}
+
+.main {
+  flex: 1;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 1.2em;
+  color: var(--heading-color);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background: var(--link-hover);
+  color: white;
+}
